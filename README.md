@@ -13,7 +13,7 @@
  
 <img width="500" height="500" alt="IMG_3988" src="https://github.com/user-attachments/assets/a6ccbba1-8c7d-449a-8844-0f34b2d9739e" />
 
-(≧ヮ≦)
+(≧ヮ≦) check out my [strawpage!!](https://mybelovedtanaka.straw.page)
 
 
 
